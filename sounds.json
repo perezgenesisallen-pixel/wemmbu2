@@ -1,0 +1,73 @@
+{
+  "entity.dweller.ambient": {
+    "subtitle": "subtitles.wemmbu_dweller.ambient",
+    "sounds": [
+      "wemmbu_dweller:entity/dweller/whisper_1",
+      "wemmbu_dweller:entity/dweller/whisper_2"
+    ]
+  },
+  "entity.dweller.echo": {
+    "subtitle": "subtitles.wemmbu_dweller.echo",
+    "sounds": [
+      "wemmbu_dweller:entity/dweller/echo_1",
+      "wemmbu_dweller:entity/dweller/echo_2",
+      "wemmbu_dweller:entity/dweller/echo_3"
+    ]
+  },
+  "entity.dweller.hurt": {
+    "subtitle": "subtitles.wemmbu_dweller.hurt",
+    "sounds": [
+      "wemmbu_dweller:entity/dweller/hurt"
+    ]
+  },
+  "entity.dweller.death": {
+    "subtitle": "subtitles.wemmbu_dweller.death",
+    "sounds": [
+      "wemmbu_dweller:entity/dweller/death"
+    ]
+  },
+  "entity.dweller.step": {
+    "subtitle": "subtitles.wemmbu_dweller.step",
+    "sounds": [
+      "wemmbu_dweller:entity/dweller/step_1",
+      "wemmbu_dweller:entity/dweller/step_2"
+    ]
+  },
+  "entity.dweller.flail_rattle": {
+    "subtitle": "subtitles.wemmbu_dweller.flail_rattle",
+    "sounds": [
+      "wemmbu_dweller:entity/dweller/rattle_1",
+      "wemmbu_dweller:entity/dweller/rattle_2"
+    ]
+  },
+  "entity.dweller.flail_swing": {
+    "subtitle": "subtitles.wemmbu_dweller.flail_swing",
+    "sounds": [
+      "wemmbu_dweller:entity/dweller/swing"
+    ]
+  },
+  "entity.dweller.flail_slam": {
+    "subtitle": "subtitles.wemmbu_dweller.flail_slam",
+    "sounds": [
+      "wemmbu_dweller:entity/dweller/slam"
+    ]
+  },
+  "entity.dweller.teleport": {
+    "subtitle": "subtitles.wemmbu_dweller.teleport",
+    "sounds": [
+      "wemmbu_dweller:entity/dweller/teleport"
+    ]
+  },
+  "entity.dweller.hunt_start": {
+    "subtitle": "subtitles.wemmbu_dweller.hunt_start",
+    "sounds": [
+      "wemmbu_dweller:entity/dweller/hunt_start"
+    ]
+  },
+  "entity.dweller.vanish": {
+    "subtitle": "subtitles.wemmbu_dweller.vanish",
+    "sounds": [
+      "wemmbu_dweller:entity/dweller/vanish"
+    ]
+  }
+}
